@@ -7,15 +7,18 @@ Utilizing various printing techniques including letterpress, offset and relief p
 Following the installation, the collaborators will create, print, and distribute a zine that documents and describes the project at diverse public spaces including, but not limited to bars, hair salons, health clinics, libraries and local booksellers. 
 
 
-**Timeline**
+**Timeline** 
+
 In the event that funds are awarded to our project, we would immediately begin selecting public signage for subversion/manipulation,  scouting prominent locations for install, and approaching local art spaces to host information sessions about the project during October and November. By the time the checks are cut in January, we will have sourced all of the necessary materials and have readied the project to begin production of the print objects/toolkits. By late January through February 26th, we will focus on installing and distributing the works into the public sphere. In March we will catalogue and document the campaign from start to finish and begin the zine layout. We would hope to have the zine object completed by April and would begin approaching business owners about stocking our publication, as well as  seek out like minded events to distribute copies at, as May begins a large season of Chicago outdoor events and festivals.
 
 
 **Relevance to Contemporary Visual Arts**
+
 This work falls into the realm of social practice. While employing well designed aestheticised art objects as a means of public messaging, mass communication and reclaiming public space, the hope is to use art as a form of conversation, consciousness raising and participation in order to save our city. I am confident in my ability to make objects of desire that participants will want to erect in diverse publics. The project with strengthen collaboration between various art collectives, individual artists, and independent businesses!
 
 
 **Intended Audience**
+
 Our audience is the residential population of the City of Chicago. Our ideal participant is anyone who feels addressed by our message and excited by the idea of installing and distributing our objects in order to be part of something larger than themselves. This includes, but is not limited to those who are politically engaged, potential voters, and neighbors.
 
 
